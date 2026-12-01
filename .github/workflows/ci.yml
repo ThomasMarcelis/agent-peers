@@ -88,7 +88,7 @@ jobs:
           repository: ThomasMarcelis/hermes-agent
           ref: ${{ env.HERMES_TEST_REF }}
           path: .hermes-test-host
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - name: Prepare isolated host test environment
         run: |
           uv venv .hermes-test-host/.venv --python 3.14
